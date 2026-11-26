@@ -34,6 +34,31 @@ can solve real-world problems.
 - **Backend:** FastAPI, Node.js
 - **Tools:** Git, GitHub, Docker
 
+
+### Featured Projects
+
+#### 1. SalesCoach AI
+An AI-powered application focused on sales conversation intelligence and model fine-tuning.
+
+- Focus: LLM fine-tuning, model evaluation, AI applications
+- Technologies: Python, Qwen, Hugging Face
+
+#### 2. Chatii
+A personal LLM application developed to explore the fundamentals of modern language models.
+
+- Focus: Tokenization, BPE, NLP, LLM architecture
+- Technologies: Python, FastAPI
+
+#### 3. Machine Learning Projects
+Practical implementations of machine learning algorithms and data-driven solutions.
+
+- Focus: Data preprocessing, feature engineering, model training and evaluation
+- Technologies: Python, Pandas, NumPy, Scikit-learn
+
+
+
 ### Connect With Me
 
 - GitHub: https://github.com/VigneshEilik
+- LinkedIn: linkedin.com/in/vignesh2k02
+- Hugging Face: https://huggingface.co/vignesh-vicky3
