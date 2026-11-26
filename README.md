@@ -60,5 +60,5 @@ Practical implementations of machine learning algorithms and data-driven solutio
 ### Connect With Me
 
 - GitHub: https://github.com/VigneshEilik
-- LinkedIn: linkedin.com/in/vignesh2k02
+- LinkedIn: https://linkedin.com/in/vignesh2k02
 - Hugging Face: https://huggingface.co/vignesh-vicky3
