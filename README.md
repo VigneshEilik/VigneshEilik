@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**VigneshEilik/VigneshEilik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Vignesh 👋
 
-Here are some ideas to get you started:
+### AI/ML Developer | Python | Data Science | Applied AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a developer passionate about building practical solutions using
+Artificial Intelligence, Machine Learning, and Data Analytics.
+
+I enjoy exploring how data, algorithms, and intelligent systems
+can solve real-world problems.
+
+### Technical Interests
+
+- Machine Learning and Deep Learning
+- Artificial Intelligence and LLM Applications
+- Data Analytics and Data Science
+- Python Development
+- Natural Language Processing
+
+### Currently Working On
+
+- Strengthening Python and problem-solving fundamentals
+- Exploring Machine Learning and Deep Learning
+- Building practical AI/ML applications
+- Learning LLMs, model fine-tuning, and evaluation
+- Developing production-oriented software projects
+
+### Technologies
+
+- **Languages:** Python, SQL, JavaScript
+- **Data:** Pandas, NumPy, Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
+- **AI:** NLP, LLMs, Generative AI
+- **Backend:** FastAPI, Node.js
+- **Tools:** Git, GitHub, Docker
+
+### Connect With Me
+
+- GitHub: https://github.com/VigneshEilik
